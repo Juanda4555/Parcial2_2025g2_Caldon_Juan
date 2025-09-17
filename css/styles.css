@@ -1,0 +1,398 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid {
+    padding: 0 !important;
+}
+
+.icono {
+    width: 41px;
+    margin: 20px;
+}
+
+.inicio {
+    background-color: #7737ae;
+    transform: matrix(90deg);
+}
+
+.aparecer {
+    animation: fadeInLeft;
+    animation-duration: 1s;
+    animation-timeline: view();
+}
+
+@keyframes moverYrotar {
+    from {
+
+        transform: translate(0, 0) rotateX(0deg);
+    }
+
+    0%,
+    10% {
+        transform: translate(0, 0) rotateX(0deg);
+    }
+
+    25% {
+        transform: translate(100px, -20px) rotateX(0deg);
+    }
+
+    30% {
+        transform: translate(100px, -20px) rotateX(90deg);
+    }
+
+    35% {
+        transform: translate(100px, -20px) rotateX(0deg);
+    }
+
+    45% {
+        transform: translate(100px, -20px) rotateX(0deg);
+    }
+
+    55% {
+        transform: translate(100px, -20px) rotateX(0deg);
+    }
+
+    65% {
+        transform: translate(100px, -20px) rotateX(90deg);
+    }
+
+    70% {
+        transform: translate(100px, -20px) rotateX(0deg);
+    }
+
+    75% {
+        transform: translate(100px, -20px);
+    }
+
+    to {
+        transform: translate(0, 0) rotateX(0deg);
+    }
+}
+
+@keyframes aparecerDesaoarecer {
+    from {
+        opacity: 0;
+    }
+
+    25%,
+    30% {
+        opacity: 0;
+    }
+
+    35% {
+        opacity: 100;
+    }
+
+    45% {
+        opacity: 100;
+    }
+
+    55% {
+        opacity: 100;
+    }
+
+    65%,
+    70% {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 0;
+    }
+}
+
+
+@font-face {
+    font-family: 'Quantico';
+    src: url(/Font/Quantico-BoldItalic.ttf);
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cairo-Bold';
+    src: url(/Font/Cairo-Bold.ttf);
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cairo-Light';
+    src: url(/Font/Cairo-Light.ttf);
+    font-weight: lighter;
+    font-style: normal;
+}
+
+.cajaLogo {
+    display: flex;
+    align-items: center;
+    width: 70%;
+
+    h1 {
+        font-family: 'Quantico';
+        color: white;
+        font-size: 1.5rem;
+    }
+}
+
+.nav,
+.navcolor {
+    background-color: #6D28AA !important;
+}
+
+.navbar {
+    padding: 40px;
+    height: 20vh;
+}
+
+.navbar-toggler {
+    border-width: 4px;
+    border-color: #00A5DB;
+}
+
+.navbar-collapse {
+    background-color: #00A5DB;
+    width: 50%;
+
+    .nav-link {
+        color: white !important;
+        font-family: 'Quantico' !important;
+    }
+
+    & ul li:hover {
+        opacity: 0.8;
+        background-color: #7e33c1;
+    }
+
+    .navbar-nav {
+        width: 100%;
+        height: 100%;
+        justify-content: space-around;
+
+
+    }
+}
+
+.botonMenu {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(0,165,219, 1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+header {
+    flex-direction: column;
+    background-color: #6D28AA;
+    align-items: center;
+    gap: 15%;
+
+    .contenedor-circular {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        width: 60%;
+        aspect-ratio: 1/1;
+        border-radius: 50%;
+        background-color: #6D28AA;
+        box-shadow: inset 2px 1px 15px #B053E2, inset -15px -6px 4px rgba(0, 0, 0, 0.25);
+
+        h2 {
+            text-align: center;
+            font-family: 'Cairo-Bold';
+            font-size: 24px;
+        }
+    }
+}
+
+
+.nav2,
+.ventana {
+    display: none;
+}
+
+footer {
+    gap: 5px;
+    background-color: #6D28AA;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 180px;
+
+    h2 {
+        color: white;
+    }
+
+    .iconos {
+        display: flex;
+        gap: 20px;
+
+        ion-icon {
+            color: white;
+            width: 37px;
+            height: 37px;
+        }
+    }
+}
+
+
+@media (min-width:300px) and (max-width:500px) {
+    .cajaLogo {
+        display: flex;
+        align-items: center;
+        width: 50%;
+
+        img {
+            width: 30px;
+            margin: 11px;
+        }
+
+        h1 {
+            font-family: 'Quantico';
+            color: white;
+            font-size: 15px;
+        }
+    }
+}
+
+@media (min-width:768px) {
+    .navbar-collapse {
+        background-color: #6D28AA;
+    }
+
+    .nav2,
+    .ventana {
+        display: block;
+    }
+
+    header {
+        padding: 5px;
+        justify-content: space-between;
+        flex-direction: row;
+        flex-wrap: wrap;
+        background-color: #6D28AA;
+        padding-bottom: 20px;
+        gap: 0%;
+
+        .menus:hover {
+            transform: rotateX(180deg);
+        }
+
+        .nav2 {
+            display: flex;
+            flex-wrap: wrap;
+            height: 45%;
+            width: 40%;
+            margin-left: 5%;
+
+            .menus {
+                display: flex;
+                align-items: center;
+                justify-content: space-evenly;
+                width: 90%;
+
+                .menu {
+                    width: 20%;
+                    border-radius: 50%;
+                    aspect-ratio: 1/1;
+                }
+
+                .circular1 {
+                    background-color: #00A5DB;
+                    box-shadow: inset 20px 20px 10px #3EC1D8, 10px 13px 20px rgba(0, 0, 0, 0.25);
+                    ;
+                }
+
+                .circular2 {
+                    background-color: #1DB812;
+                    box-shadow: inset 20px 20px 10px #89E026, 10px 13px 20px rgba(0, 0, 0, 0.25);
+                    ;
+                }
+
+                .circular3 {
+                    background-color: #CC1316;
+                    box-shadow: inset 20px 20px 10px #F14E35, 10px 13px 20px rgba(0, 0, 0, 0.25);
+                    ;
+                }
+            }
+
+
+
+        }
+
+        h2 {
+            color: white;
+            text-align: start;
+            font-family: 'Cairo-Light';
+            font-size: 60px;
+        }
+
+        .contenedor-circular {
+            display: flex;
+            color: white;
+            width: 35%;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+            background-color: #00A5DB;
+            box-shadow: inset 2px 1px 15px #21dfcc, inset -15px -6px 10px rgba(0, 0, 0, 0);
+
+            h2 {
+                display: none;
+            }
+
+            .ventana {
+                display: flex;
+                text-align: center;
+                justify-content: center;
+                width: 70%;
+                height: 50%;
+                position: relative;
+                left: -100px;
+                background-color: #cbcbcb;
+                border-radius: 48%;
+                animation-name: moverYrotar;
+                animation-duration: 4s;
+                animation-delay: 2s;
+                animation-iteration-count: infinite;
+
+                img {
+                    opacity: 0;
+                    width: 20%;
+                    height: auto;
+                    object-fit: contain;
+                    animation-name: aparecerDesaoarecer;
+                    animation-duration: 4s;
+                    animation-delay: 2s;
+                    animation-iteration-count: infinite;
+                }
+            }
+        }
+
+    }
+
+    footer {
+        gap: 5px;
+        background-color: #6D28AA;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        height: 180px;
+
+        h2 {
+            color: white;
+            font-size: 20px;
+        }
+
+        .iconos {
+            display: flex;
+            gap: 20px;
+
+            ion-icon {
+                color: white;
+                width: 37px;
+                height: 37px;
+            }
+        }
+    }
+}

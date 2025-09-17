@@ -1,0 +1,74 @@
+@media (min-width:992px) {
+    .carrucel {
+        width: 70%;
+
+        .slide {
+            width: 100%;
+        }
+    }
+
+    .carousel-inner {
+        display: flex;
+        justify-content: center;
+    }
+
+    .carousel-item {
+        transform: translateX(-25%);
+    }
+
+    .carrucel .card {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 10%;
+        padding: 20px;
+        border-color: #6D28AA;
+        border-width: 1px;
+        border-radius: 17px !important;
+        height: 60vh;
+        transition: 1s;
+
+        .card-body {
+            display: none;
+        }
+
+        img {
+            transition: 1s;
+            width: 100%;
+            border-radius: 10%;
+        }
+
+        h3 {
+            display: none;
+            margin-top: 10px;
+            font-family: 'Quantico';
+            color: #00D7DB;
+            font-size: 25px;
+        }
+
+        p {
+            display: none;
+            font-family: 'Cairo-Light';
+            color: white;
+            font-size: 20px;
+        }
+
+    }
+
+    .card:hover {
+        background-color: #6D28AA;
+        border: solid 5px #00A5DB;
+
+        img {
+            transform: translateX(-100%);
+            position: absolute;
+        }
+
+        .card-body,
+        h3,
+        p {
+            display: block;
+        }
+    }
+
+}

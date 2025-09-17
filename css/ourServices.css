@@ -1,0 +1,202 @@
+.servicios {
+    background-color: #7737ae;
+}
+
+@font-face {
+    font-family: 'Quantico';
+    src: url(/Font/Quantico-BoldItalic.ttf);
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cairo-Bold';
+    src: url(/Font/Cairo-Bold.ttf);
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cairo-Light';
+    src: url(/Font/Cairo-Light.ttf);
+    font-weight: lighter;
+    font-style: normal;
+}
+
+main {
+    align-items: center;
+
+    .subTitulo {
+        text-align: center;
+        font-size: 32px;
+        font-family: 'Quantico';
+        color: #00A5DB;
+        margin-bottom: 50px;
+    }
+
+    .text {
+        width: 281px;
+        font-family: 'Cairo-Light';
+        font-size: 17px;
+    }
+
+    article {
+        margin: 20px;
+        padding: 20px;
+    }
+}
+
+.card {
+    margin: 20px;
+    padding: 10px;
+    border-color: #00A5DB;
+    border-width: 3px;
+
+    h3 {
+        font-family: 'Cairo-Bold';
+        font-size: 22px;
+        margin: 5px;
+        color: #6D28AA;
+    }
+
+    p {
+        font-family: 'Cairo-Light';
+        font-size: 17px;
+    }
+}
+
+.carrucel {
+    margin: 20px;
+}
+
+.carrucel .card {
+    margin-top: 20px;
+    align-items: center;
+    padding: 20px;
+    border-color: #6D28AA;
+    border-width: 1px;
+    border-radius: 17px !important;
+    height: 60vh;
+
+    img {
+        border-radius: 50%;
+        width: 50%;
+        aspect-ratio: 1/1;
+    }
+
+    h3 {
+        margin-top: 10px;
+        font-family: 'Quantico';
+        color: #00D7DB;
+        font-size: 21px;
+    }
+
+    p {
+        font-family: 'Cairo-Light';
+
+    }
+}
+
+.carousel-indicators {
+    button {
+        background-color: #00A5DB !important;
+    }
+}
+
+
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2300D7DB'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0'/%3e%3c/svg%3e") !important;
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2300D7DB'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/%3e%3c/svg%3e") !important;
+}
+
+.imagen {
+    display: none;
+}
+
+@media (min-width:768px) {
+    .texto {
+        height: 100vh;
+        justify-content: space-between;
+        align-items: center;
+
+        .introduccion {
+            width: 45%;
+
+            p {
+                width: 100%;
+                font-family: 'Cairo-Light';
+                font-size: 29px;
+            }
+        }
+    }
+
+    .imagen {
+        display: block;
+        width: 50%;
+
+        img {
+            width: 100%;
+            object-fit: contain;
+            border-radius: 35%;
+            filter: contrast(150%);
+        }
+    }
+
+    .tarjetas {
+        height: 100vh;
+    }
+
+    .tarjetas .cards {
+        height: 75vh;
+
+        .card {
+            width: 30% !important;
+            height: 40% !important;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 25%;
+            background-color: transparent !important;
+            
+            h3 {
+                border-radius: 25%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                height: 100%;
+                width: 100%;
+                transition: 1s;
+            }
+
+            .card-body {
+                display: none;
+                transition: 2s;
+            }
+
+            &:hover {
+                .card-body{
+                    display: block;
+                    p{
+                        font-size: 26px;
+                    }
+                }
+
+                h3 {
+                    position: absolute;
+                    transform: translateY(100%);
+                    z-index: 6;
+                    background-color: #6D28AA;
+                    color: #00A5DB;
+
+                }
+            }
+        }
+    }
+
+    .carrucel {
+        height: 100vh;
+    }
+}

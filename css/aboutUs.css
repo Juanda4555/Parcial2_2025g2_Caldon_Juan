@@ -1,0 +1,178 @@
+.SobreNosotros {
+    background-color: #7737ae;
+}
+
+
+.imagen-container {
+    display: none;
+}
+
+@font-face {
+    font-family: 'Quantico';
+    src: url(/Font/Quantico-BoldItalic.ttf);
+    font-weight: bold;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Cairo-Bold';
+    src: url(/Font/Cairo-Bold.ttf);
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cairo-Light';
+    src: url(/Font/Cairo-Light.ttf);
+    font-weight: lighter;
+    font-style: normal;
+}
+
+main {
+    padding: 20px;
+    align-items: center;
+
+    article {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .parrafoSobre {
+        width: 281px;
+        font-family: 'Cairo-Light';
+        font-size: 17px;
+    }
+
+}
+
+.text {
+    text-align: center;
+    font-size: 32px;
+    font-family: 'Quantico';
+    color: #00A5DB;
+}
+
+.iconos {
+    margin: 20px;
+    display: flex;
+    color: #6D28AA;
+    gap: 50px;
+
+    ion-icon {
+        width: 31px;
+        height: 31px;
+    }
+}
+
+.carrucel {
+    margin: 20px;
+}
+
+.card {
+    margin-top: 20px;
+    align-items: center;
+    padding: 20px;
+    border-color: #6D28AA;
+    border-width: 1px;
+    border-radius: 17px !important;
+    height: 60vh;
+
+    img {
+        border-radius: 50%;
+        width: 50%;
+        aspect-ratio: 1/1;
+    }
+
+    h3 {
+        margin-top: 10px;
+        font-family: 'Quantico';
+        color: #00D7DB;
+        font-size: 21px;
+    }
+
+    p {
+        font-family: 'Cairo-Light';
+
+    }
+}
+
+
+.carousel-indicators {
+    button {
+        background-color: #00A5DB !important;
+    }
+}
+
+
+.carousel-control-prev-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2300D7DB'%3e%3cpath d='M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0'/%3e%3c/svg%3e") !important;
+}
+
+.carousel-control-next-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%2300D7DB'%3e%3cpath d='M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708'/%3e%3c/svg%3e") !important;
+}
+
+@media (min-width:768px) {
+    main {
+        padding: 50px;
+        gap: 70%;
+
+        .introduccion {
+            height: 100vh;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+    }
+
+    .texto {
+        margin-left: 30px;
+        width: 50%;
+
+        .parrafoSobre {
+            width: 100%;
+            font-family: 'Cairo-Light';
+            font-size: 26px;
+        }
+    }
+
+    .iconos {
+        margin: 20px;
+        display: flex;
+        color: #6D28AA;
+        gap: 20%;
+        justify-content: center;
+
+        ion-icon {
+            width: 50px;
+            height: 50px;
+        }
+    }
+
+
+    .imagen-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 40%;
+        aspect-ratio: 1/1;
+        background-color: #6D28AA;
+        border-radius: 50%;
+
+        div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        img {
+            border: solid #00A5DB 13px;
+            width: 90%;
+            aspect-ratio: 1/1;
+            border-radius: 50%;
+        }
+    }
+
+
+
+}
